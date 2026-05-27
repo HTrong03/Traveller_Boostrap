@@ -1,0 +1,370 @@
+body {
+  height: 4774px; /**/
+  background: #ffffff;
+  margin: calc(100%-100px);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+h4 {
+  margin: 0;
+}
+
+p {
+  margin-top: 8px;
+}
+/*Phần logo Jadoo*/
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 140px;
+  font-size: 18px;
+  background: white;
+}
+
+/*Kích thước logo*/
+.logo img {
+  width: 115px;
+  height: 33.99px;
+}
+/*phần menu destination, ....*/
+.menu {
+  display: flex;
+  gap: 60px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu li a {
+  text-decoration: none;
+  color: black;
+}
+
+/*phần mnu Login,...*/
+.menu-right {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.menu-right a {
+  text-decoration: none;
+  color: black;
+}
+
+.signup {
+  padding: 6px 12px;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  background: white;
+  cursor: pointer; /*đổi hình dạng con trỏ chuột*/
+  font-size: 15px;
+}
+
+#demoVideo {
+  display: none;
+}
+
+/*Nút play demo*/
+.play-demo {
+  width: 52px;
+  height: 52px;
+  border: none;
+  background: #df6951;
+  border-radius: 30px;
+  margin-left: 29px;
+  margin-right: 10px;
+}
+
+.play-demo:hover {
+  width: 53px;
+  height: 53px;
+}
+.lang {
+  font-size: 16px;
+}
+
+/*Phần nội dung 1*/
+.first {
+  width: 1201px;
+  height: 764px;
+  display: flex;
+  justify-content: space-between;
+  padding: 0px 140px;
+  align-items: center;
+}
+
+.first-left {
+  width: 630px;
+  height: 535px;
+}
+.find-out {
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  color: white;
+  background: #f1a501;
+}
+
+.find-out:hover {
+  width: 130px;
+  height: 50px;
+}
+
+/*Phần nội dung 2 Category*/
+.second {
+  margin: 100px 140px;
+}
+
+.services {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  text-align: center;
+}
+
+.services img {
+  /*  chỉnh kích thước hình ảnh */
+  width: 150px;
+  height: 100px;
+  display: block;
+  margin: 0 auto;
+}
+
+.services p {
+  font-size: 20px;
+}
+
+.service-box {
+  width: 220px;
+  padding: 30px 20px;
+}
+
+/* Rectangle 6 */
+
+.service-flight {
+  position: relative;
+  z-index: 1;
+  width: 220px;
+  padding: 30px 20px;
+  border-radius: 36px;
+
+  box-shadow: 0px 100px 80px rgba(0, 0, 0, 0.02),
+    0px 64.8148px 46.8519px rgba(0, 0, 0, 0.0151852),
+    0px 38.5185px 25.4815px rgba(0, 0, 0, 0.0121481),
+    0px 20px 13px rgba(0, 0, 0, 0.01),
+    0px 8.14815px 6.51852px rgba(0, 0, 0, 0.00785185),
+    0px 1.85185px 3.14815px rgba(0, 0, 0, 0.00481481);
+}
+
+/*Phần nội dung thứ 3 Top Selling*/
+.destinations h3 {
+  text-align: center;
+  font-size: 50px;
+  text-transform: capitalize; /*viết hoa chữ cái đầu tiên của mỗi từ*/
+  margin-top: 15px;
+}
+
+.third {
+  margin: 0px 140px;
+  width: 1102px;
+  height: 617px;
+  left: 100px;
+  top: 1614px;
+}
+
+.place {
+  flex-wrap: wrap; /*sd Flexbox xuống dòng (wrap) nếu không đủ chỗ trên một dòng.*/
+  gap: 30px;
+  display: flex;
+  justify-content: center;
+}
+
+.place img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+}
+
+.content1 {
+  padding: 20px;
+}
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  width: 315px;
+  height: 457px;
+  left: 173px;
+  top: 1774px;
+}
+
+/*Easy and Fast*/
+.middle1 {
+  margin: 120px 190px;
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  align-items: center;
+}
+
+.step {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.icons img {
+  width: 36px;
+  height: 36px;
+  padding: 5px;
+}
+
+.content-right {
+  background: #fff;
+  border-radius: 26px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  width: 370px;
+  height: 400px;
+}
+
+.greece {
+  width: 309px;
+  height: 161px;
+  opacity: 1;
+  border-radius: 24px;
+  padding: 10px;
+  margin-bottom: 15px;
+}
+
+/*Testimonials*/
+.testimonial {
+  display: flex;
+  justify-content: space-between;
+  padding: 50px 140px;
+  background-color: white;
+  gap: 60px;
+}
+
+.testimonial-left {
+  width: 60%;
+}
+
+.dots {
+  display: flex;
+  gap: 10px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  background-color: #c75252;
+  border-radius: 50%;
+}
+
+.dot.active {
+  background: #39425d;
+}
+
+.testimonial-right {
+  width: 60%;
+  position: relative;
+}
+
+/* Logo Model */
+.logo-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 100px 140px;
+  gap: 5px;
+}
+
+.model img {
+  width: 100px;
+  height: auto;
+}
+
+.expedia {
+  width: 241px;
+  height: 86px;
+  position: relative;
+  background: #ffffff;
+  box-shadow: 0px 100px 80px rgba(0, 0, 0, 0.02),
+    0px 64.8148px 46.8519px rgba(0, 0, 0, 0.0151852),
+    0px 38.5185px 25.4815px rgba(0, 0, 0, 0.0121481),
+    0px 20px 13px rgba(0, 0, 0, 0.01),
+    0px 8.14815px 6.51852px rgba(0, 0, 0, 0.00785185),
+    0px 1.85185px 3.14815px rgba(0, 0, 0, 0.00481481);
+  border-radius: 10px;
+}
+
+/* Form Subscribe  */
+.form-email {
+  background: #f0ecfd;
+  width: 1170px;
+  height: 400px;
+  margin: 50px 140px;
+  padding-top: 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+.email-box {
+  width: 421px;
+  height: 68px;
+  display: flex;
+  align-items: center;
+  background-color: white;
+  padding: 10px 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.email-icon {
+  width: 20px;
+  margin-right: 10px;
+}
+
+.email-input {
+  border: none;
+  outline: none;
+  font-size: 16px;
+  background: none;
+  width: 200px;
+}
+.subscribe-container {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding-left: 250px;
+  padding-top: 30px;
+  border-radius: 15px;
+  width: fit-content;
+}
+
+.Sub {
+  width: 180px;
+  height: 68px;
+  border: none;
+  border-radius: 15px;
+  background: linear-gradient(180deg, #ff946d 0%, #ff7d68 100%);
+  color: white;
+}
+
+.Sub:hover {
+  width: 185px;
+  height: 70px;
+}

@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traveler</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- icon -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Volkhov:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top ">
+        <div class="container d-flex  nav-scroll align-content-center py-2">
+            <a class="navbar-brand pb-xxl-3 pb-xl-3 pb-lg-3" href="#Jadoo"><img src="img/Logo.png" alt=""></a>
+            <!-- pb-xxl-3 pb-xl-4 pb-lg-4  -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item "> <a class="nav-link a" href="#destinations">Destinations</a> </li>
+                    <li class="nav-item "> <a class="nav-link a" href="#hotels">Hotels</a> </li>
+                    <li class="nav-item "> <a class="nav-link a" href="#flights">Flights</a> </li>
+                    <li class="nav-item "> <a class="nav-link a" href="#bookings">Bookings</a> </li>
+                    <!-- ================== -->
+                    <li class="nav-item"> <a class="nav-link a" href="#login"> Login</a> </li>
+
+                    <li class="nav-item">
+                        <form class="nav-item mt-1">
+                            <!-- <button class="btn btn-sign px-3 py-1" style="border: 1px solid black; border-radius: 6px;"
+                                type="submit"><a href="#signup" style="text-decoration: none;"> Sign
+                                    up</a>
+                            </button> -->
+                            <a href="#signup" class="btn btn-sign px-3 py-1"
+                                style="border: 1px solid black; border-radius: 6px;">
+                                Sign up
+                            </a>
+                        </form>
+                    </li>
+
+                    <li class="nav-item dropdown a"> <a class="nav-link " href="#EN" id="navbarDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">EN<i class="bi bi-chevron-down ms-1"
+                                style="color: #212832;"></i>
+                        </a>
+                        <ul class="dropdown-menu rounded-3 p-2" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item " href="#English" data-lang="EN">EN</a></li>
+                            <li><a class="dropdown-item " href="#VietNam" data-lang="VN">VN</a></li>
+                            <li><a class="dropdown-item " href="#japan" data-lang="JP">JP</a></li>
+                        </ul>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Section head -->
+
+    <section class=" section-head section-padding">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-5 col-md-12">
+                    <h3><b style="color: #DF6951;">BEST DESTINATIONS AROUND THE WORLD</b></h3>
+                    <h1 class="fw-bold pt-lg-1">Travel, enjoy
+                        and live a new and full life</h1>
+                    <p class="pt-lg-3 pb-lg-3"> Built Wicket longer admire do barton vanity itself do in it. Preferred
+                        to
+                        sportsmen
+                        it engrossed
+                        listening. Park gate sell they west hard for the. </p>
+
+                    <div class="">
+                        <a href="#services" class="btn btn-warning text-white find-out p-lg-3 p-md-2 p-sm-2">Find out
+                            more</a>
+                        <!-- <a href="#services" class="find-out"><button class="find-out">Find out more</button></a> -->
+
+                        <button class="btn play-demo rounded-circle video-btn" data-bs-toggle="modal"
+                            data-src="https://www.youtube.com/embed/TgIgpLesnp8?si=SttT1TFHP3UfsEhP"
+                            data-bs-target="#myModal" style="background: #df6951;"><span style="color: white;"
+                                class="ps-lg-1">&#9658;</span></button>
+                        <span class="demo-label">Play Demo</span>
+                        <!-- Modal -->
+                        <div class="modal fade" id="myModal" tabindex="-1" role="dialog"
+                            aria-labelledby="exampleModalLabel" aria-hidden="true">
+                            <div class="modal-dialog" role="document">
+                                <div class="modal-content">
+                                    <div class="modal-body">
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                            aria-label="Close"></span>
+                                        </button>
+                                        <!-- 16:9 aspect ratio -->
+                                        <div class="ratio ratio-16x9">
+                                            <iframe class="embed-responsive-item" src="" id="video"
+                                                allowscriptaccess="always" allow="autoplay"></iframe>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div
+                    class="col-lg-7 col-md-12  img-traveler position-relative d-flex justify-content-center align-items-center ">
+
+                    <img src="img/plane.svg" alt="" class=" pt-5 position-absolute"
+                        style="width:14%; top:3vw; left:15%;">
+                    <img src=" img/Traveller(1).png" alt="Traveller" class="img-fluid justify-items-center">
+                    <img src="img/plane.svg" alt="" class="position-absolute"
+                        style="z-index: -1;width:14%; top:25%; right: 2.3vw; ">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Category -->
+    <section id="services" class="services section-padding">
+        <div class="container">
+            <div class="row reveal">
+                <div class="col-12">
+                    <div class="section-header text-center pb-5">
+                        <h4 class="fs-6 " style="color: #5E6282;">CATEGORY</h4>
+                        <h2 class="fw-bold fs-1" style="color: #181E4B;">We Offer Best Services</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="row mt-3 reveal">
+                <div class="col-12 col-md-6 col-lg-3 mb-4">
+                    <div class="card text-center pb-2 card1">
+                        <div class="card-body">
+                            <img src="img/satellite-dish.png" alt="..." class="img-fluid pb-5">
+                            <h5 class="card-title">Calculated Weather</h5>
+                            <p class="card-text px-4">Built Wicket longer admire do barton
+                                vanity itself do in it.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3 mb-4">
+                    <div class="card text-center pb-2 card1 " style="border: none;">
+                        <div class="card-body radius1">
+                            <img src="img/images (1).png" alt="..." class="img-fluid pb-4 ">
+                            <h5 class="card-title">Best Flights</h5>
+                            <p class="card-text px-4">Engrossed listening. Park gate sell they
+                                west hard for the.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3 mb-4">
+                    <div class="card text-center pb-2 card1 ">
+                        <div class="card-body">
+                            <img src="img/microphone.png" alt="..." class="img-fluid pb-5">
+                            <h5 class="card-title">Local Events</h5>
+                            <p class="card-text px-4">Barton vanity itself do in it. Preferd to
+                                men it engrossed listening. </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3 mb-4">
+                    <div class="card text-center pb-2 card1 ">
+                        <div class="card-body">
+                            <img src="img/settings.png" alt="..." class="img-fluid pb-5">
+                            <h5 class="card-title">Customization</h5>
+                            <p class="card-text px-4">We deliver outsourced aviation services
+                                for military customers</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Top Selling -->
+    <section id="portfolio" class="portfolio section-padding">
+        <div class="container">
+            <div class="row reveal  mx-0">
+                <div class="col-12">
+                    <div class="section-header text-center pb-5">
+                        <h4 class="fs-6" style="color: #5E6282;">Top Selling</h4>
+                        <h2 class="fw-bold fs-1" style="color: #181E4B;">Top Destinations</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="row g-5">
+                <div class="col-12 col-md-12 col-lg-4  reveal">
+                    <div class="card pl overflow-hidden h-100 mx-auto" style="border-radius: 30px;">
+                        <img src="img/Rome.png" alt="Cinque Terre" class="img-fluid w-100">
+                        <div class="px-4 py-2 pt-4" style="z-index: 1;">
+                            <div class="d-flex">
+                                <p class="col-6">Rome, Italty</p>
+                                <p class="col-6 text-end">$5,42k</p>
+                            </div>
+                            <p><i class="bi bi-cursor-fill"></i> 10 Days Trip</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-12 col-lg-4  reveal">
+                    <div class="card pl overflow-hidden h-100 mx-auto" style="border-radius: 30px; ">
+                        <img src="img/London.jpg" alt="Cinque Terre" class=" ">
+                        <div class="px-4 py-2 pt-4" style="z-index: 1;">
+                            <div class="d-flex">
+                                <p class="col-6">London, UK</p>
+                                <p class="col-6 text-end">$4,2k</p>
+                            </div>
+                            <p><i class="bi bi-cursor-fill "></i> 12 Days Trip</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-12 col-lg-4  reveal">
+                    <div class="card pl overflow-hidden h-100 mx-auto" style="border-radius: 30px; "> <img
+                            src="img/Europe.png" alt="Cinque Terre" class="">
+                        <div class="px-4 py-2 pt-4" style="z-index: 1;">
+                            <div class="d-flex">
+                                <p class="col-6">Full Europe</p>
+                                <p class="col-6 text-end">$15k</p>
+                            </div>
+                            <p><i class="bi bi-cursor-fill"></i> 28 Days Trip</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Section Easy and Fast -->
+    <section class="portfolio mb-5" style="margin-top: 8rem;">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-12 col-lg-6 ">
+                    <div class="section-header">
+                        <h4 class="fs-6" style="color: #5E6282;">Easy and Fast</h4>
+                        <h2 class="fw-bold fs-1" style=" color: #181E4B;">Book Your Next
+                            Trip <br>In 3 Easy
+                            Steps</h2>
+                    </div>
+                    <ul class="list-unstyled">
+                        <li class="d-flex mb-lg-3 mt-lg-4 mt-3 mb-md-3">
+                            <div class="me-3 img-icons">
+                                <img src="img/vector.png" alt="">
+                            </div>
+                            <div>
+                                <h5 class="fw-bold fs-6">Choose Destination</h5>
+                                <p class="pt-0">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Urna, tortor
+                                    tempus.</p>
+                            </div>
+                        </li>
+                        <li class="d-flex mb-lg-3 mb-md-3">
+                            <div class="me-3 img-icons" style="background:#F15A2B;">
+                                <img src="img/swimming.png" style="width:24px; height:24px;">
+                            </div>
+                            <div>
+                                <h5 class="fw-bold fs-6">Make Payment</h5>
+                                <p class="">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Urna, tortor
+                                    tempus.</p>
+                            </div>
+                        </li>
+                        <li class="d-flex ">
+                            <div class="me-3 img-icons" style="background: #006380;">
+                                <img src="img/taxi.png" style="width:24px; height:24px;">
+                            </div>
+                            <div>
+                                <h5 class="fw-bold fs-6">Reach Airport on Selected Date</h5>
+                                <p class="">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Urna, tortor
+                                    tempus.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-6 mt-5 d-flex justify-content-center reveal">
+                    <div class="card-trip text-dark border-0 mx-0 d-inline-block" style="border-radius: 30px; ">
+                        <div class="card-body">
+                            <div class="img-area mb-3">
+                                <img src="img/sc.jpg" alt="Trip" class="img-fluid" style="border-radius: 20px;">
+                            </div>
+                            <h4 class="fs-5 text-body">Trip To Greece</h4>
+                            <p>14-29 June | by Robbin John</p>
+
+                            <div class="d-flex mb-3 gap-2">
+                                <img src="img/leaf.png" alt="leaf" class="img-fluid img-section">
+                                <img src="img/map.png" alt="map" class="img-fluid img-section">
+                                <img src="img/send.png" alt="send" class="img-fluid img-section">
+                            </div>
+
+                            <div class="d-flex justify-content-between align-items-center">
+                                <p class="mb-0">
+                                    <img src="img/building.png" style="padding-right: 10px;">24 people going
+                                </p>
+                                <button class="border-0 bg-white">
+                                    <img src="img/heart.png" alt="heart">
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Section Carousel -->
+    <section id="carousel-section" style="margin-top: 7rem;">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <div class="col-md-12 col-lg-5 mb-4 col-12">
+                    <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-indicators ms-0" style="justify-content: left;">
+                            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0"
+                                class="active btn-carousel" aria-current="true" aria-label="Slide 1"></button>
+                            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                                aria-label="Slide 2" class="btn-carousel"></button>
+                            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                                aria-label="Slide 3" class="btn-carousel"></button>
+                        </div>
+                        <div class="carousel-inner py-4">
+                            <div class="carousel-item active mb-5">
+                                <h4 class="fs-6">TESTIMONIALS</h4>
+                                <h2 class="text-dark fs-1 pb-lg-5">What People Say <br>About Us.</h2>
+
+                            </div>
+                            <div class="carousel-item mb-5">
+                                <h4 class="fs-6">TESTIMONIALS</h4>
+                                <h2 class="text-dark fs-1 pb-lg-5">What People Say <br>About Us.</h2>
+                            </div>
+                            <div class="carousel-item mb-5">
+                                <h4 class="fs-6">TESTIMONIALS</h4>
+                                <h2 class="text-dark fs-1 pb-lg-5">What People Say <br> About Us.</h2>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-12 col-lg-7 d-flex flex-wrap gap-3 reveal shadow rounded-3 p-3">
+                    <img src="img/face.png" alt="face" style="border-radius: 50%; width: 68px; height: 68px;">
+                    <div>
+                        <p class="mb-4">“On the Windows talking painted pasture yet its express parties use. Sure last
+                            upon he same
+                            as knew next. Of believed or diverted no.”</p>
+                        <h5 class="fw-bold">Mike taylor</h5>
+                        <p class="mb-0 text-muted">Lahore, Pakistan</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Brand -->
+    <section id="brand" class="container logo reveal">
+        <div class="logo-row d-flex flex-wrap">
+            <div class="logo-highlight">
+                <a href="#form"><img src="img/axon.png" class="img" alt="axon"></a>
+                <!-- href="https://www.axon.com/vi-vn -->
+            </div>
+            <div class="logo-highlight px-lg-3 ">
+                <a href="#form"><img src="img/Jetstar.png" class="img" alt=" jetstar"></a>
+                <!-- https://www.jetstar.com/vn/vi/home?adults=1&flight-type=2&origin=SGN -->
+            </div>
+            <div class="logo-highlight px-lg-3 ">
+                <a href="#form"><img src="img/expedia.png" class="img" alt="expedia"></a>
+                <!-- https://www.expedia.com.vn/ -->
+            </div>
+            <div class="logo-highlight px-lg-3 ">
+                <a href="#form"><img src="img/Qantas.png" class="img" alt="Qantas"></a>
+                <!-- https://qantamedia.com/ -->
+            </div>
+            <div class="logo-highlight px-lg-3 ">
+                <a href="#form"><img class="img" src="img/Alitalia.png" alt="Alitalia"></a>
+                <!-- https://www.ihg.com/onerewards/content/vn/vi/earn-rewards/miles/alitalia -->
+            </div>
+        </div>
+    </section>
+    <!-- Section Form -->
+    <form action="#" id="form-section">
+        <div class="container">
+            <div class="text-center reveal position-relative" id="d-form">
+                <div class="click-icon rounded-circle position-absolute">
+                    <img src="img/clickform.png" alt="" style="width: 2.3rem;">
+                </div>
+
+                <h4 class="fw-bold fs-2">Subscribe to get information, lastest news and other <br>
+                    interesting offer about Jadoo
+                </h4>
+                <div class="row">
+                    <div class="d-flex justify-content-center">
+                        <div class="email-box col-lg-8">
+                            <img src="img/email1.png" class="email-icon">
+                            <input type="email" required placeholder="Your email" class="email-input fs-6">
+                        </div>
+                        <button class="btn Sub ms-lg-4 col-lg-4 flex-wrap text-white " type=" submit">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </form>
+
+
+    <!-- Footer -->
+    <footer id="footer" class="pb-5 pt-4">
+        <div class="container">
+            <div class="row align-items-baseline pb-sm-4 justify-content-center px-2">
+                <!-- Logo + giới thiệu -->
+                <div class="col-12 col-md-12 col-lg-3 mb-4 info-row pb-0">
+                    <h4 style=" color: #181E4B;" class="mb-lg-4 fs-1">Jadoo.</h4>
+                    <p class="small">Book your trip in minute, get full <br> Control for much longer. </p>
+                </div>
+
+                <!-- Company -->
+                <div class="col-4 col-md-4 col-lg-2 info-row pr">
+                    <h5 class="mb-lg-4">Company</h5>
+                    <a href="#about">
+                        <p>About</p>
+                    </a>
+                    <a href="#Careers">
+                        <p>Careers</p>
+                    </a>
+                    <a href="#Mobile">
+                        <p>Mobile</p>
+                    </a>
+
+                    <br>
+                </div>
+
+                <!-- Contact -->
+                <div class="col-4 col-md-4 col-lg-2 info-row pr">
+                    <h5 class="mb-lg-4">Contact</h5>
+                    <a href="#Help/FAQ">
+                        <p>Help/FAQ</p>
+                    </a>
+                    <a href="Press">
+                        <p>Press</p>
+                    </a>
+                    <a href="#Affiliates">
+                        <p>Affiliates</p>
+                    </a>
+                    <br>
+                </div>
+
+                <!-- More -->
+                <div class="col-4 col-md-4 col-lg-2 info-row pr">
+                    <h5 class="mb-lg-4">More</h5>
+                    <a href="#">
+                        <p>Airlinefees</p>
+                    </a>
+                    <a href="#">
+                        <p>Airline</p>
+                    </a>
+                    <a href="#">
+                        <p>Low fare tips</p>
+                    </a>
+                    <br>
+                </div>
+
+                <!-- Social + App -->
+                <div class="col-12 col-md-12 col-lg-3" style="width: 280px; ">
+                    <div class="footer-text">
+                        <div class="d-flex gap-4 mb-lg-3">
+                            <a href="#"><img src="img/fb.png" alt=""></a>
+                            <a href="#"><img src="img/intsa.png" alt=""></a>
+                            <a href="#"><img src="img/tw.png" alt=""></a>
+                        </div>
+
+                        <h5 class="mt-lg-4">Discover our app</h5>
+                    </div>
+                    <div class="footer-logo d-flex flex-wrap gap-1 pt-0 justify-content-center mb-md-5">
+                        <a href="#" class="btn-app">
+                            <img src="img/google-play.png" alt="Google Play">
+                            <div class="text">
+                                <span class="big">GET IT ON</span>
+                                <span class="big">GOOGLE PLAY</span>
+                            </div>
+                        </a>
+                        <a href="#" class="btn-app">
+                            <img src="img/apple.png" alt="Apple Store">
+                            <div class="text">
+                                <span class="small">Available on the</span>
+                                <span class="big">Apple Store</span>
+                            </div>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <p class="text-center small jadoo-link pt-xxl-1 pb-lg-1 ">All rights reserved@jadoo.co</p>
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
